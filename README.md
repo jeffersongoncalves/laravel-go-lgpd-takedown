@@ -2,6 +2,10 @@
 
 # Laravel Go LGPD Takedown
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-lgpd-takedown?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-lgpd-takedown/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-lgpd-takedown/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-lgpd-takedown/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-lgpd-takedown?style=flat-square)](LICENSE.md)
+
 Notice and takedown for children and adolescents (ECA Digital, Lei 15.211/2025, arts. 27 to 30) for [Laravel for Go](https://go.laravel.com): notices must identify the reporter; apparent exploitation, sexual abuse, kidnapping or grooming is taken down at once and owes a report to the authorities; removed content is hidden but kept as evidence for a retention period; the author can appeal and get it restored; reporters with many rejected notices are flagged.
 
 Go port of [jeffersongoncalves/laravel-lgpd-takedown](https://github.com/jeffersongoncalves/laravel-lgpd-takedown).
